@@ -1,0 +1,1766 @@
+Archive member included to satisfy reference by file (symbol)
+
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-impure.o)
+                              build/main.o (_impure_ptr)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memset.o)
+                              build/tcpconsole.o (memset)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+                              build/lwip/core/def.o (strncmp)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+                              build/tcpconsole.o (memmove)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-impure.o) (__sf)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+                              build/tcpconsole.o (strlen)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o) (_fclose_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+                              build/drv_enc28j60.o (printf)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcpy.o)
+                              build/drv_enc28j60.o (memcpy)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o) (_malloc_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o) (_free_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+                              build/lwip/core/ethernet.o (memcmp)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-errno.o)
+                              build/syscalls.o (__errno)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o)
+                              build/main.o (setbuf)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o) (setvbuf)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mlock.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o) (__malloc_lock)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o) (__swhatbuf_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o) (_sbrk_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o) (__sread)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o) (__sflush_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o) (_fwalk_sglue)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o) (_fstat_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o) (_vfprintf_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o) (_isatty_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o) (errno)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o) (_dtoa_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o) (__swsetup_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-malloc.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o) (malloc)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o) (_write_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o) (_close_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o) (_lseek_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o) (_read_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o) (memchr)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o) (__sprint_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o) (__assert_func)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o) (_Balloc)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o) (_localeconv_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o) (__global_locale)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o) (__ascii_mbtowc)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o) (abort)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o) (_calloc_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o) (fiprintf)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o) (__ascii_wctomb)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o) (__sfvwrite_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o) (raise)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o) (strcmp)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o) (_vfiprintf_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o) (_realloc_r)
+/home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+                              /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o) (_kill_r)
+
+There are no discarded input sections
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+ROM              0x80000000         0x00080000         xr
+RAM              0x00001000         0x00005000         xrw
+VRAM             0xc0800000         0x00010000         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtbegin.o
+LOAD /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a
+LOAD /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/libgcc.a
+LOAD build/drv_enc28j60.o
+LOAD build/exception.o
+LOAD build/gpu.o
+LOAD build/main.o
+LOAD build/opl3.o
+LOAD build/syscalls.o
+LOAD build/tcpconsole.o
+LOAD build/tftp.o
+LOAD build/uart.o
+LOAD build/lwip/core/altcp_alloc.o
+LOAD build/lwip/core/altcp.o
+LOAD build/lwip/core/altcp_tcp.o
+LOAD build/lwip/core/def.o
+LOAD build/lwip/core/dns.o
+LOAD build/lwip/core/ethernet.o
+LOAD build/lwip/core/inet_chksum.o
+LOAD build/lwip/core/init.o
+LOAD build/lwip/core/ip.o
+LOAD build/lwip/core/mem.o
+LOAD build/lwip/core/memp.o
+LOAD build/lwip/core/netif.o
+LOAD build/lwip/core/pbuf.o
+LOAD build/lwip/core/raw.o
+LOAD build/lwip/core/sys.o
+LOAD build/lwip/core/stats.o
+LOAD build/lwip/core/tcp.o
+LOAD build/lwip/core/tcp_in.o
+LOAD build/lwip/core/tcp_out.o
+LOAD build/lwip/core/timeouts.o
+LOAD build/lwip/core/udp.o
+LOAD build/lwip/core/ipv4/acd.o
+LOAD build/lwip/core/ipv4/autoip.o
+LOAD build/lwip/core/ipv4/dhcp.o
+LOAD build/lwip/core/ipv4/etharp.o
+LOAD build/lwip/core/ipv4/icmp.o
+LOAD build/lwip/core/ipv4/igmp.o
+LOAD build/lwip/core/ipv4/ip4_addr.o
+LOAD build/lwip/core/ipv4/ip4.o
+LOAD build/lwip/core/ipv4/ip4_frag.o
+LOAD build/startup.o
+LOAD /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/libgcc.a
+LOAD /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a
+LOAD /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/libgcc.a
+LOAD /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtend.o
+
+.text           0x80000000    0x1afca
+ *(.startup*)
+ .startup       0x80000000       0x76 build/startup.o
+                0x80000008                start
+ *(.text*)
+ *fill*         0x80000076        0x2 
+ .text          0x80000078       0xe4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtbegin.o
+ .text          0x8000015c     0x13b4 build/drv_enc28j60.o
+                0x8000015c                enc28j60_netif_init
+                0x800001b4                Delay
+                0x800001e0                ENC28J60_SendByte
+                0x800001f4                enc28j60ReadOp
+                0x8000025e                enc28j60WriteOp
+                0x800002a6                enc28j60PowerDown
+                0x800003ca                enc28j60PowerUp
+                0x80000468                enc28j60ReadBuffer
+                0x800004b6                enc28j60WriteBuffer
+                0x80000506                enc28j60SetBank
+                0x80000586                enc28j60Read
+                0x8000062e                enc28j60Write
+                0x80000710                enc28j60PhyReadH
+                0x80000aba                enc28j60PhyWrite
+                0x80000bcc                enc28j60clkout
+                0x80000be6                pbuf_to_buffer
+                0x80000c50                lwip_setup
+                0x80000cb8                enc28j60Init
+                0x80000f5e                enc28j60getrev
+                0x8000100a                enc28j60EnableBroadcast
+                0x8000102a                enc28j60DisableBroadcast
+                0x8000104a                enc28j60EnableMulticast
+                0x8000106a                enc28j60DisableMulticast
+                0x8000108a                enc28j60linkup
+                0x8000109a                enc28j60PacketSend
+                0x8000124c                enc28j60_output
+                0x800012d0                enc28j60PacketReceive
+                0x800013bc                enc28j60_rx_poll
+ .text          0x80001510      0x1ae build/exception.o
+                0x80001510                trap15_handler
+                0x8000152e                genericHandler
+                0x800015ae                printStackFrame
+                0x80001604                screenFlashHandler
+                0x80001696                installHandler
+                0x800016a4                initializeGenericHandling
+ *fill*         0x800016be        0x2 
+ .text          0x800016c0       0xe2 build/gpu.o
+                0x800016c0                gpuWriteReg
+                0x800016da                setColor
+                0x80001764                setMode
+                0x8000177c                initGPU
+ *fill*         0x800017a2        0x2 
+ .text          0x800017a4      0x1f2 build/main.o
+                0x800017a4                atoi
+                0x80001846                sys_now
+                0x80001858                newline
+                0x8000187c                print_char
+                0x80001908                delayLoop
+                0x80001960                printIp
+ .text.startup  0x80001996      0x362 build/main.o
+                0x80001996                main
+ .text          0x80001cf8      0x2ee build/opl3.o
+                0x80001cf8                detectOPLHandler
+                0x80001e00                delay
+                0x80001e2e                detectOpl
+ *fill*         0x80001fe6        0x2 
+ .text          0x80001fe8       0x9e build/syscalls.o
+                0x80001fe8                sbrk
+                0x80001ffc                write
+                0x8000202e                read
+                0x8000204a                close
+                0x8000204e                fstat
+                0x8000205e                lseek
+                0x80002062                isatty
+                0x80002070                kill
+                0x80002080                getpid
+                0x80002084                _exit
+ *fill*         0x80002086        0x2 
+ .text          0x80002088     0x16c4 build/tcpconsole.o
+                0x8000228e                cmd_echo
+                0x8000235e                cmd_help
+                0x8000257e                cmd_jmp_addr
+                0x800027c6                cmd_tftp_load
+                0x80002a04                cmd_poke
+                0x80002c48                cmd_hexdump
+                0x80002fd2                cmd_fill
+                0x80003416                parse_command
+                0x80003710                console_init
+ .text          0x8000374c      0xaf2 build/tftp.o
+                0x80003fd8                tftp_init_common
+                0x80004076                tftp_init_server
+                0x80004086                tftp_init_client
+                0x80004096                tftp_cleanup
+                0x800040c4                tftp_get
+                0x80004182                tftp_put
+ *fill*         0x8000423e        0x2 
+ .text          0x80004240      0x1a2 build/uart.o
+                0x80004240                systemTickHandler
+                0x80004284                detectUartHandler
+                0x800042e0                detectUart
+                0x8000433c                setOutput
+                0x8000434e                resetOutPut
+                0x80004360                readInput
+                0x80004380                spiExchange
+                0x800043d8                ioTest
+ *fill*         0x800043e2        0x2 
+ .text          0x800043e4        0x0 build/lwip/core/altcp_alloc.o
+ .text          0x800043e4        0x0 build/lwip/core/altcp.o
+ .text          0x800043e4        0x0 build/lwip/core/altcp_tcp.o
+ .text          0x800043e4      0x24e build/lwip/core/def.o
+                0x800043e4                lwip_strnstr
+                0x80004442                lwip_strnistr
+                0x800044ba                lwip_stricmp
+                0x80004500                lwip_strnicmp
+                0x80004554                lwip_itoa
+                0x800045f8                lwip_memcmp_consttime
+ *fill*         0x80004632        0x2 
+ .text          0x80004634        0x0 build/lwip/core/dns.o
+ .text          0x80004634      0x1f2 build/lwip/core/ethernet.o
+                0x80004634                ethernet_input
+                0x800047a0                ethernet_output
+ *fill*         0x80004826        0x2 
+ .text          0x80004828      0x35c build/lwip/core/inet_chksum.o
+                0x80004828                lwip_standard_chksum
+                0x80004912                inet_chksum_pseudo
+                0x800049e4                ip_chksum_pseudo
+                0x800049fa                inet_chksum_pseudo_partial
+                0x80004ae6                ip_chksum_pseudo_partial
+                0x80004b04                inet_chksum
+                0x80004b1a                inet_chksum_pbuf
+ .text          0x80004b84       0x2a build/lwip/core/init.o
+                0x80004b84                lwip_init
+ *fill*         0x80004bae        0x2 
+ .text          0x80004bb0        0x0 build/lwip/core/ip.o
+ .text          0x80004bb0      0x53e build/lwip/core/mem.o
+                0x80004bb0                mem_init
+                0x80004bfa                mem_free
+                0x80004d8c                mem_trim
+                0x80004f24                mem_malloc
+                0x800050a2                mem_calloc
+ *fill*         0x800050ee        0x2 
+ .text          0x800050f0      0x18c build/lwip/core/memp.o
+                0x800050f0                memp_init_pool
+                0x8000513a                memp_init
+                0x800051ae                memp_malloc_pool
+                0x800051e6                memp_malloc
+                0x80005228                memp_free_pool
+                0x8000524c                memp_free
+ .text          0x8000527c      0x6ba build/lwip/core/netif.o
+                0x80005280                netif_init
+                0x80005282                netif_input
+                0x800052b4                netif_set_ipaddr
+                0x80005334                netif_set_netmask
+                0x80005362                netif_set_gw
+                0x80005390                netif_set_addr
+                0x800054ce                netif_add
+                0x800056a6                netif_add_noaddr
+                0x800056c6                netif_remove
+                0x80005788                netif_set_default
+                0x80005792                netif_set_up
+                0x800057ae                netif_set_down
+                0x800057dc                netif_set_link_up
+                0x80005802                netif_set_link_down
+                0x80005828                netif_index_to_name
+                0x80005890                netif_get_by_index
+                0x800058ba                netif_find
+                0x8000591a                netif_name_to_index
+ *fill*         0x80005936        0x2 
+ .text          0x80005938      0xe20 build/lwip/core/pbuf.o
+                0x800059da                pbuf_free_ooseq
+                0x80005a06                pbuf_alloc
+                0x80005b6c                pbuf_alloc_reference
+                0x80005bb2                pbuf_alloced_custom
+                0x80005c0e                pbuf_realloc
+                0x80005cae                pbuf_add_header
+                0x80005d0a                pbuf_add_header_force
+                0x80005d62                pbuf_remove_header
+                0x80005d9a                pbuf_header
+                0x80005e18                pbuf_header_force
+                0x80005ea8                pbuf_free_header
+                0x80005efa                pbuf_free
+                0x80005f06                pbuf_clen
+                0x80005f1a                pbuf_ref
+                0x80005f32                pbuf_cat
+                0x80005f7a                pbuf_chain
+                0x80005fa2                pbuf_dechain
+                0x8000601e                pbuf_copy_partial_pbuf
+                0x80006176                pbuf_copy
+                0x8000619a                pbuf_copy_partial
+                0x8000621a                pbuf_get_contiguous
+                0x800062a8                pbuf_skip
+                0x800062d6                pbuf_take
+                0x8000634e                pbuf_take_at
+                0x80006426                pbuf_coalesce
+                0x800064c6                pbuf_clone
+                0x80006512                pbuf_get_at
+                0x80006548                pbuf_try_get_at
+                0x80006584                pbuf_put_at
+                0x800065ba                pbuf_memcmp
+                0x8000667a                pbuf_memfind
+                0x800066da                pbuf_strstr
+ .text          0x80006758        0x0 build/lwip/core/raw.o
+ .text          0x80006758        0x0 build/lwip/core/sys.o
+ .text          0x80006758        0x2 build/lwip/core/stats.o
+                0x80006758                stats_init
+ *fill*         0x8000675a        0x2 
+ .text          0x8000675c     0x1aa0 build/lwip/core/tcp.o
+                0x80006bd8                tcp_init
+                0x80006bda                tcp_free
+                0x80006bf8                tcp_close
+                0x80006c20                tcp_shutdown
+                0x80006cb2                tcp_abandon
+                0x80006ef8                tcp_abort
+                0x80006f08                tcp_bind
+                0x80006fb6                tcp_bind_netif
+                0x80006fda                tcp_listen_with_backlog_and_err
+                0x800070e8                tcp_listen_with_backlog
+                0x80007100                tcp_update_rcv_ann_wnd
+                0x8000716e                tcp_recved
+                0x80007226                tcp_recv_null
+                0x80007292                tcp_connect
+                0x80007466                tcp_slowtmr
+                0x80007a54                tcp_txnow
+                0x80007a8c                tcp_process_refused_data
+                0x80007b3e                tcp_fasttmr
+                0x80007be4                tcp_tmr
+                0x80007c02                tcp_segs_free
+                0x80007c3e                tcp_seg_free
+                0x80007c70                tcp_setprio
+                0x80007c80                tcp_seg_copy
+                0x80007cc0                tcp_alloc
+                0x80007f46                tcp_new
+                0x80007f52                tcp_new_ip_type
+                0x80007f5c                tcp_arg
+                0x80007f6c                tcp_recv
+                0x80007f86                tcp_sent
+                0x80007fa0                tcp_err
+                0x80007fba                tcp_accept
+                0x80007fd4                tcp_poll
+                0x80007ff4                tcp_pcb_purge
+                0x80008016                tcp_pcb_remove
+                0x8000802a                tcp_next_iss
+                0x80008046                tcp_eff_send_mss_netif
+                0x8000808a                tcp_netif_ip_addr_changed
+                0x8000815c                tcp_debug_state_str
+                0x8000816a                tcp_tcp_get_tcp_addrinfo
+                0x800081b4                tcp_free_ooseq
+ .text          0x800081fc     0x2200 build/lwip/core/tcp_in.o
+                0x800094ac                tcp_input
+                0x8000a3f2                tcp_trigger_input_pcb_close
+ .text          0x8000a3fc     0x2104 build/lwip/core/tcp_out.o
+                0x8000af1c                tcp_write
+                0x8000b85e                tcp_split_unsent_seg
+                0x8000baf2                tcp_send_fin
+                0x8000bb52                tcp_enqueue_flags
+                0x8000bb76                tcp_output
+                0x8000bb92                tcp_rexmit_rto_prepare
+                0x8000bc2e                tcp_rexmit_rto_commit
+                0x8000bc5a                tcp_rexmit_rto
+                0x8000bd2a                tcp_rexmit
+                0x8000bdf0                tcp_rexmit_fast
+                0x8000beca                tcp_rst
+                0x8000bfdc                tcp_rst_netif
+                0x8000c126                tcp_send_empty_ack
+                0x8000c132                tcp_keepalive
+                0x8000c252                tcp_zero_window_probe
+ .text          0x8000c500      0x316 build/lwip/core/timeouts.o
+                0x8000c5e8                tcp_timer_needed
+                0x8000c648                sys_timeouts_init
+                0x8000c69e                sys_timeout
+                0x8000c6e4                sys_untimeout
+                0x8000c74a                sys_check_timeouts
+                0x8000c7c0                sys_restart_timeouts
+                0x8000c7f0                sys_timeouts_sleeptime
+ *fill*         0x8000c816        0x2 
+ .text          0x8000c818      0x8c4 build/lwip/core/udp.o
+                0x8000c818                udp_init
+                0x8000c81a                udp_input
+                0x8000cace                udp_bind
+                0x8000cc20                udp_sendto_if_src
+                0x8000cdde                udp_sendto_if
+                0x8000ce64                udp_sendto
+                0x8000ceca                udp_send
+                0x8000cef6                udp_bind_netif
+                0x8000cf1a                udp_connect
+                0x8000cfa8                udp_disconnect
+                0x8000cfc4                udp_recv
+                0x8000cfda                udp_remove
+                0x8000d02a                udp_new
+                0x8000d060                udp_new_ip_type
+                0x8000d096                udp_netif_ip_addr_changed
+ .text          0x8000d0dc      0x59a build/lwip/core/ipv4/acd.o
+                0x8000d0dc                acd_add
+                0x8000d110                acd_remove
+                0x8000d152                acd_start
+                0x8000d1b4                acd_stop
+                0x8000d1c4                acd_network_changed_link_down
+                0x8000d1dc                acd_tmr
+                0x8000d38e                acd_arp_reply
+                0x8000d5a4                acd_netif_ip_addr_changed
+ *fill*         0x8000d676        0x2 
+ .text          0x8000d678        0x0 build/lwip/core/ipv4/autoip.o
+ .text          0x8000d678     0x22d0 build/lwip/core/ipv4/dhcp.o
+                0x8000ed72                dhcp_set_struct
+                0x8000edba                dhcp_cleanup
+                0x8000edf4                dhcp_start
+                0x8000eefa                dhcp_inform
+                0x8000f082                dhcp_network_changed_link_up
+                0x8000f0ca                dhcp_renew
+                0x8000f2d6                dhcp_release_and_stop
+                0x8000f50a                dhcp_coarse_tmr
+                0x8000f834                dhcp_fine_tmr
+                0x8000f908                dhcp_release
+                0x8000f916                dhcp_stop
+                0x8000f91a                dhcp_supplied_address
+ .text          0x8000f948      0xe4e build/lwip/core/ipv4/etharp.o
+                0x8000fdfe                etharp_tmr
+                0x8000fede                etharp_cleanup_netif
+                0x8000ff36                etharp_find_addr
+                0x8000ffae                etharp_get_entry
+                0x8001001a                etharp_input
+                0x800102fa                etharp_query
+                0x80010540                etharp_output
+                0x800106f2                etharp_request
+                0x80010728                etharp_acd_probe
+                0x80010760                etharp_acd_announce
+ *fill*         0x80010796        0x2 
+ .text          0x80010798      0x586 build/lwip/core/ipv4/icmp.o
+                0x800108c0                icmp_input
+                0x80010cea                icmp_dest_unreach
+                0x80010d04                icmp_time_exceeded
+ *fill*         0x80010d1e        0x2 
+ .text          0x80010d20        0x0 build/lwip/core/ipv4/igmp.o
+ .text          0x80010d20      0x380 build/lwip/core/ipv4/ip4_addr.o
+                0x80010d20                ip4_addr_isbroadcast_u32
+                0x80010d70                ip4_addr_netmask_valid
+                0x80010dac                ip4addr_aton
+                0x80010fb0                ipaddr_addr
+                0x80010fd4                ip4addr_ntoa_r
+                0x80011088                ip4addr_ntoa
+ .text          0x800110a0      0x99e build/lwip/core/ipv4/ip4.o
+                0x8001130e                ip4_route
+                0x8001139a                ip4_input
+                0x80011918                ip4_output_if
+                0x8001197c                ip4_output_if_src
+                0x800119cc                ip4_output
+ *fill*         0x80011a3e        0x2 
+ .text          0x80011a40      0xd6e build/lwip/core/ipv4/ip4_frag.o
+                0x80011d3c                ip_reass_tmr
+                0x80011d96                ip4_reass
+                0x800124f0                ip4_frag
+ *fill*         0x800127ae        0x2 
+ .text          0x800127b0        0x0 build/startup.o
+ .text          0x800127b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-impure.o)
+ .text          0x800127b0       0x72 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memset.o)
+                0x800127b0                memset
+ *fill*         0x80012822        0x2 
+ .text          0x80012824       0xa8 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+                0x80012824                strncmp
+ .text          0x800128cc      0x162 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+                0x800128cc                memmove
+ *fill*         0x80012a2e        0x2 
+ .text          0x80012a30      0x340 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+                0x80012c20                __sfp
+                0x80012d1c                __sinit
+                0x80012d3c                __sfp_lock_acquire
+                0x80012d3e                __sfp_lock_release
+                0x80012d40                __fp_lock_all
+                0x80012d58                __fp_unlock_all
+ .text          0x80012d70       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+                0x80012d70                strlen
+ .text          0x80012d84       0xea /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+                0x80012d84                _fclose_r
+                0x80012e5c                fclose
+ *fill*         0x80012e6e        0x2 
+ .text          0x80012e70       0x4a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+                0x80012e70                _printf_r
+                0x80012e94                printf
+ *fill*         0x80012eba        0x2 
+ .text          0x80012ebc       0x6e /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcpy.o)
+                0x80012ebc                memcpy
+ *fill*         0x80012f2a        0x2 
+ .text          0x80012f2c      0x840 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+                0x80012f2c                _malloc_r
+ .text          0x8001376c      0x426 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+                0x8001376c                _malloc_trim_r
+                0x80013846                _free_r
+ *fill*         0x80013b92        0x2 
+ .text          0x80013b94       0x78 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+                0x80013b94                memcmp
+ .text          0x80013c0c        0x8 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-errno.o)
+                0x80013c0c                __errno
+ .text          0x80013c14       0x26 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o)
+                0x80013c14                setbuf
+ *fill*         0x80013c3a        0x2 
+ .text          0x80013c3c      0x206 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+                0x80013c3c                setvbuf
+ *fill*         0x80013e42        0x2 
+ .text          0x80013e44        0x4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mlock.o)
+                0x80013e44                __malloc_lock
+                0x80013e46                __malloc_unlock
+ .text          0x80013e48      0x1ce /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+                0x80013e48                __smakebuf_r
+                0x80013f7c                __swhatbuf_r
+ *fill*         0x80014016        0x2 
+ .text          0x80014018       0x2a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+                0x80014018                _sbrk_r
+ *fill*         0x80014042        0x2 
+ .text          0x80014044      0x114 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+                0x80014044                __sread
+                0x8001407c                __seofread
+                0x80014080                __swrite
+                0x80014106                __sseek
+                0x80014146                __sclose
+ .text          0x80014158      0x264 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+                0x80014158                __sflush_r
+                0x80014310                _fflush_r
+                0x80014350                fflush
+ .text          0x800143bc       0x54 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+                0x800143bc                _fwalk_sglue
+ .text          0x80014410       0x2e /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+                0x80014410                _fstat_r
+ *fill*         0x8001443e        0x2 
+ .text          0x80014440     0x1c38 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+                0x80014440                _vfprintf_r
+                0x80015fba                vfprintf
+ .text          0x80016078       0x2a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+                0x80016078                _isatty_r
+ *fill*         0x800160a2        0x2 
+ .text          0x800160a4       0xaa /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+                0x800160a4                _reclaim_reent
+ *fill*         0x8001614e        0x2 
+ .text          0x80016150     0x159a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+                0x800162ae                _dtoa_r
+ *fill*         0x800176ea        0x2 
+ .text          0x800176ec      0x126 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+                0x800176ec                __swsetup_r
+ *fill*         0x80017812        0x2 
+ .text          0x80017814       0x28 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-malloc.o)
+                0x80017814                malloc
+                0x80017828                free
+ .text          0x8001783c       0x34 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+                0x8001783c                _write_r
+ .text          0x80017870       0x2a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+                0x80017870                _close_r
+ *fill*         0x8001789a        0x2 
+ .text          0x8001789c       0x34 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+                0x8001789c                _lseek_r
+ .text          0x800178d0       0x34 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+                0x800178d0                _read_r
+ .text          0x80017904       0x9a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+                0x80017904                memchr
+ *fill*         0x8001799e        0x2 
+ .text          0x800179a0       0x36 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+                0x800179a0                __sprint_r
+ *fill*         0x800179d6        0x2 
+ .text          0x800179d8       0x7e /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+                0x800179d8                __assert_func
+                0x80017a44                __assert
+ *fill*         0x80017a56        0x2 
+ .text          0x80017a58      0xdc2 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+                0x80017a58                _Balloc
+                0x80017ae4                _Bfree
+                0x80017b02                __multadd
+                0x80017be0                __s2b
+                0x80017cc2                __hi0bits
+                0x80017d26                __lo0bits
+                0x80017d90                __i2b
+                0x80017e30                __multiply
+                0x80018002                __pow5mult
+                0x800180ec                __lshift
+                0x800181fc                __mcmp
+                0x80018248                __mdiff
+                0x80018404                __ulp
+                0x80018480                __b2d
+                0x80018586                __d2b
+                0x80018698                __ratio
+                0x80018740                _mprec_log10
+                0x80018768                __copybits
+                0x800187ba                __any_on
+ *fill*         0x8001881a        0x2 
+ .text          0x8001881c       0x1c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+                0x8001881c                __localeconv_l
+                0x80018828                _localeconv_r
+                0x80018830                localeconv
+ .text          0x80018838       0xb2 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+                0x80018838                _setlocale_r
+                0x8001888c                __locale_mb_cur_max
+                0x80018896                setlocale
+ *fill*         0x800188ea        0x2 
+ .text          0x800188ec       0x44 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+                0x800188ec                _mbtowc_r
+                0x800188f4                __ascii_mbtowc
+ .text          0x80018930       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o)
+                0x80018930                abort
+ .text          0x80018944       0xca /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+                0x80018944                _calloc_r
+ *fill*         0x80018a0e        0x2 
+ .text          0x80018a10       0x46 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+                0x80018a10                _fiprintf_r
+                0x80018a32                fiprintf
+ *fill*         0x80018a56        0x2 
+ .text          0x80018a58       0x34 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+                0x80018a58                _wctomb_r
+                0x80018a60                __ascii_wctomb
+ .text          0x80018a8c      0x3ac /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+                0x80018a8c                __sfvwrite_r
+ .text          0x80018e38      0x35c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+                0x80018e38                _init_signal_r
+                0x80018e7a                _signal_r
+                0x80018edc                _raise_r
+                0x80018f54                __sigtramp_r
+                0x80018fe2                raise
+                0x8001905c                signal
+                0x800190c0                _init_signal
+                0x80019104                __sigtramp
+ .text          0x80019194       0x78 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+                0x80019194                strcmp
+ .text          0x8001920c      0xe66 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+                0x8001920c                _vfiprintf_r
+                0x80019fb4                vfiprintf
+ *fill*         0x8001a072        0x2 
+ .text          0x8001a074      0x5ec /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+                0x8001a074                _realloc_r
+ .text          0x8001a660       0x34 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+                0x8001a660                _kill_r
+                0x8001a68e                _getpid_r
+ .text          0x8001a694       0x24 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtend.o
+ *(.rodata*)
+ .rodata.str1.1
+                0x8001a6b8      0x661 build/drv_enc28j60.o
+                                 0x17 (size before relaxing)
+ .rodata        0x8001ad19        0x1 build/drv_enc28j60.o
+                0x8001ad19                _ctype_
+ .rodata.str1.1
+                0x8001ad1a        0x0 build/exception.o
+                                 0x2d (size before relaxing)
+ .rodata.str1.1
+                0x8001ad1a        0x0 build/main.o
+                                 0xea (size before relaxing)
+ .rodata.str1.1
+                0x8001ad1a        0x0 build/opl3.o
+                                 0x1d (size before relaxing)
+ .rodata.str1.1
+                0x8001ad1a        0x0 build/tcpconsole.o
+                                0x262 (size before relaxing)
+ .rodata.str1.1
+                0x8001ad1a        0x0 build/tftp.o
+                                0x15a (size before relaxing)
+ .rodata.str1.1
+                0x8001ad1a        0x0 build/uart.o
+                                 0x1d (size before relaxing)
+ .rodata        0x8001ad1a        0xc build/lwip/core/ethernet.o
+                0x8001ad1a                ethzero
+                0x8001ad20                ethbroadcast
+ .rodata        0x8001ad26       0xb4 build/lwip/core/memp.o
+                0x8001ad26                memp_pools
+                0x8001ad4a                memp_PBUF_POOL
+                0x8001ad5a                memp_PBUF
+                0x8001ad6a                memp_SYS_TIMEOUT
+                0x8001ad7a                memp_FRAG_PBUF
+                0x8001ad8a                memp_REASSDATA
+                0x8001ad9a                memp_TCP_SEG
+                0x8001adaa                memp_TCP_PCB_LISTEN
+                0x8001adba                memp_TCP_PCB
+                0x8001adca                memp_UDP_PCB
+ .rodata        0x8001adda       0x50 build/lwip/core/tcp.o
+                0x8001adda                tcp_pcb_lists
+ .rodata.str1.1
+                0x8001ae2a        0x0 build/lwip/core/tcp.o
+                                 0x68 (size before relaxing)
+ .rodata        0x8001ae2a       0x34 build/lwip/core/timeouts.o
+                0x8001ae2a                lwip_num_cyclic_timers
+                0x8001ae2e                lwip_cyclic_timers
+ .rodata        0x8001ae5e        0x8 build/lwip/core/ipv4/ip4_addr.o
+                0x8001ae5e                ip_addr_broadcast
+                0x8001ae62                ip_addr_any
+ .rodata.str1.1
+                0x8001ae66        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+                                 0x3b (size before relaxing)
+ .rodata        0x8001ae66       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+ .rodata.str1.1
+                0x8001ae86        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+                                 0x4a (size before relaxing)
+ .rodata.str1.1
+                0x8001ae86        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+                                 0x3d (size before relaxing)
+ .rodata.str1.1
+                0x8001ae86        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+                                 0x3c (size before relaxing)
+ .rodata        0x8001ae86      0x124 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+                0x8001ae92                __mprec_tinytens
+                0x8001aeba                __mprec_bigtens
+                0x8001aee2                __mprec_tens
+ .rodata.str1.1
+                0x8001afaa        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+                                  0xb (size before relaxing)
+ .rodata.str1.1
+                0x8001afaa        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+                                 0x29 (size before relaxing)
+ .rodata        0x8001afaa       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+
+.fini           0x8001afca        0x6
+ .fini          0x8001afca        0x6 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtbegin.o
+
+.init           0x8001afd0        0xc
+ .init          0x8001afd0        0x6 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtbegin.o
+ .init          0x8001afd6        0x6 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtend.o
+
+.eh_frame       0x8001afdc        0x4
+ .eh_frame      0x8001afdc        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtbegin.o
+ .eh_frame      0x8001afdc        0x4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtend.o
+
+.data           0x00001000      0x72c load address 0x8001afe0
+                0x00001000                        _data_start = .
+ *(.data*)
+ .data          0x00001000        0x4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtbegin.o
+                0x00001000                __dso_handle
+ .data          0x00001004        0x0 build/drv_enc28j60.o
+ .data          0x00001004        0x0 build/exception.o
+ .data          0x00001004        0x0 build/gpu.o
+ .data          0x00001004        0x0 build/main.o
+ .data          0x00001004        0x0 build/opl3.o
+ .data          0x00001004        0x4 build/syscalls.o
+ .data          0x00001008       0x74 build/tcpconsole.o
+                0x00001008                dummy_ctx
+                0x0000101c                commands
+ .data          0x0000107c        0x0 build/tftp.o
+ .data          0x0000107c        0x0 build/uart.o
+ .data          0x0000107c        0x0 build/lwip/core/altcp_alloc.o
+ .data          0x0000107c        0x0 build/lwip/core/altcp.o
+ .data          0x0000107c        0x0 build/lwip/core/altcp_tcp.o
+ .data          0x0000107c        0x0 build/lwip/core/def.o
+ .data          0x0000107c        0x0 build/lwip/core/dns.o
+ .data          0x0000107c        0x0 build/lwip/core/ethernet.o
+ .data          0x0000107c        0x0 build/lwip/core/inet_chksum.o
+ .data          0x0000107c        0x0 build/lwip/core/init.o
+ .data          0x0000107c        0x0 build/lwip/core/ip.o
+ .data          0x0000107c        0x0 build/lwip/core/mem.o
+ .data          0x0000107c        0x0 build/lwip/core/memp.o
+ .data          0x0000107c        0x0 build/lwip/core/netif.o
+ .data          0x0000107c        0x0 build/lwip/core/pbuf.o
+ .data          0x0000107c        0x0 build/lwip/core/raw.o
+ .data          0x0000107c        0x0 build/lwip/core/sys.o
+ .data          0x0000107c        0x0 build/lwip/core/stats.o
+ .data          0x0000107c        0x6 build/lwip/core/tcp.o
+ *fill*         0x00001082        0x2 
+ .data          0x00001084        0x0 build/lwip/core/tcp_in.o
+ .data          0x00001084        0x0 build/lwip/core/tcp_out.o
+ .data          0x00001084        0x0 build/lwip/core/timeouts.o
+ .data          0x00001084        0x2 build/lwip/core/udp.o
+ *fill*         0x00001086        0x2 
+ .data          0x00001088        0x0 build/lwip/core/ipv4/acd.o
+ .data          0x00001088        0x0 build/lwip/core/ipv4/autoip.o
+ .data          0x00001088        0x4 build/lwip/core/ipv4/dhcp.o
+ .data          0x0000108c        0x0 build/lwip/core/ipv4/etharp.o
+ .data          0x0000108c        0x0 build/lwip/core/ipv4/icmp.o
+ .data          0x0000108c        0x0 build/lwip/core/ipv4/igmp.o
+ .data          0x0000108c        0x0 build/lwip/core/ipv4/ip4_addr.o
+ .data          0x0000108c        0x0 build/lwip/core/ipv4/ip4.o
+ .data          0x0000108c        0x0 build/lwip/core/ipv4/ip4_frag.o
+ .data          0x0000108c        0x0 build/startup.o
+ .data          0x0000108c      0x11a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-impure.o)
+                0x0000108c                _impure_ptr
+                0x00001090                _impure_data
+ *fill*         0x000011a6        0x2 
+ .data          0x000011a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memset.o)
+ .data          0x000011a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+ .data          0x000011a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+ .data          0x000011a8        0xc /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+                0x000011a8                __sglue
+ .data          0x000011b4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+ .data          0x000011b4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+ .data          0x000011b4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+ .data          0x000011b4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcpy.o)
+ .data          0x000011b4      0x410 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+                0x000011b4                __malloc_sbrk_base
+                0x000011b8                __malloc_trim_threshold
+                0x000011bc                __malloc_av_
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-errno.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mlock.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-malloc.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+ .data          0x000015c4        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+ .data          0x000015c4      0x168 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+                0x000015c4                __global_locale
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o)
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+ .data          0x0000172c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtend.o
+                0x0000172c                        _data_end = .
+
+.ctors          0x0000172c        0x8 load address 0x8001b70c
+ .ctors         0x0000172c        0x4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtbegin.o
+ .ctors         0x00001730        0x4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtend.o
+
+.dtors          0x00001734        0x8 load address 0x8001b714
+ .dtors         0x00001734        0x4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtbegin.o
+ .dtors         0x00001738        0x4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtend.o
+                0x00001738                __DTOR_END__
+
+.tm_clone_table
+                0x0000173c        0x0 load address 0x8001b71c
+ .tm_clone_table
+                0x0000173c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtbegin.o
+ .tm_clone_table
+                0x0000173c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtend.o
+
+.bss            0x0000173c     0x3c74 load address 0x8001b71c
+                0x0000173c                        _bss_start = .
+ *(.bss*)
+ .bss           0x0000173c       0x1e /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtbegin.o
+ *fill*         0x0000175a        0x2 
+ .bss           0x0000175c       0x3f build/drv_enc28j60.o
+                0x0000175c                enc_netif
+ *fill*         0x0000179b        0x1 
+ .bss           0x0000179c        0xa build/exception.o
+                0x0000179c                dummy2
+                0x000017a0                isRed
+                0x000017a2                stackFrame
+ *fill*         0x000017a6        0x2 
+ .bss           0x000017a8        0x0 build/gpu.o
+ .bss           0x000017a8        0xe build/main.o
+                0x000017a8                counter
+                0x000017b0                cursor_y
+                0x000017b1                cursor_x
+ *fill*         0x000017b6        0x2 
+ .bss           0x000017b8        0x2 build/opl3.o
+                0x000017b8                oplPresent
+                0x000017b9                status
+ *fill*         0x000017ba        0x2 
+ .bss           0x000017bc        0x0 build/syscalls.o
+ .bss           0x000017bc      0x210 build/tcpconsole.o
+                0x000017bc                tftp_ptr
+                0x000017c0                tftp_start
+                0x000017c4                active_pcb
+ .bss           0x000019cc       0x24 build/tftp.o
+ .bss           0x000019f0        0x6 build/uart.o
+                0x000019f0                dummy
+                0x000019f4                ledState
+                0x000019f5                uartPresent
+ *fill*         0x000019f6        0x2 
+ .bss           0x000019f8        0x0 build/lwip/core/altcp_alloc.o
+ .bss           0x000019f8        0x0 build/lwip/core/altcp.o
+ .bss           0x000019f8        0x0 build/lwip/core/altcp_tcp.o
+ .bss           0x000019f8        0x0 build/lwip/core/def.o
+ .bss           0x000019f8        0x0 build/lwip/core/dns.o
+ .bss           0x000019f8        0x0 build/lwip/core/ethernet.o
+ .bss           0x000019f8        0x0 build/lwip/core/inet_chksum.o
+ .bss           0x000019f8        0x0 build/lwip/core/init.o
+ .bss           0x000019f8       0x16 build/lwip/core/ip.o
+                0x000019f8                ip_data
+ *fill*         0x00001a0e        0x2 
+ .bss           0x00001a10      0x658 build/lwip/core/mem.o
+                0x00001a10                ram_heap
+ .bss           0x00002068     0x2f5e build/lwip/core/memp.o
+                0x00002068                memp_memory_PBUF_POOL_base
+                0x00004648                memp_memory_PBUF_base
+                0x00004748                memp_memory_SYS_TIMEOUT_base
+                0x000047a8                memp_memory_FRAG_PBUF_base
+                0x00004910                memp_memory_REASSDATA_base
+                0x000049b0                memp_memory_TCP_SEG_base
+                0x00004ab0                memp_memory_TCP_PCB_LISTEN_base
+                0x00004bb0                memp_memory_TCP_PCB_base
+                0x00004ed0                memp_memory_UDP_PCB_base
+ *fill*         0x00004fc6        0x2 
+ .bss           0x00004fc8        0x9 build/lwip/core/netif.o
+                0x00004fc8                netif_default
+                0x00004fcc                netif_list
+ *fill*         0x00004fd1        0x3 
+ .bss           0x00004fd4        0x1 build/lwip/core/pbuf.o
+                0x00004fd4                pbuf_free_ooseq_pending
+ *fill*         0x00004fd5        0x3 
+ .bss           0x00004fd8        0x0 build/lwip/core/raw.o
+ .bss           0x00004fd8        0x0 build/lwip/core/sys.o
+ .bss           0x00004fd8       0xd6 build/lwip/core/stats.o
+                0x00004fd8                lwip_stats
+ *fill*         0x000050ae        0x2 
+ .bss           0x000050b0       0x18 build/lwip/core/tcp.o
+                0x000050b0                tcp_active_pcbs_changed
+                0x000050b2                tcp_tw_pcbs
+                0x000050b6                tcp_active_pcbs
+                0x000050ba                tcp_listen_pcbs
+                0x000050be                tcp_bound_pcbs
+                0x000050c2                tcp_ticks
+ .bss           0x000050c8       0x34 build/lwip/core/tcp_in.o
+                0x000050c8                tcp_input_pcb
+ .bss           0x000050fc        0x0 build/lwip/core/tcp_out.o
+ .bss           0x000050fc        0xc build/lwip/core/timeouts.o
+ .bss           0x00005108        0x4 build/lwip/core/udp.o
+                0x00005108                udp_pcbs
+ .bss           0x0000510c        0x0 build/lwip/core/ipv4/acd.o
+ .bss           0x0000510c        0x0 build/lwip/core/ipv4/autoip.o
+ .bss           0x0000510c       0x2e build/lwip/core/ipv4/dhcp.o
+ *fill*         0x0000513a        0x2 
+ .bss           0x0000513c       0xde build/lwip/core/ipv4/etharp.o
+ *fill*         0x0000521a        0x2 
+ .bss           0x0000521c        0x0 build/lwip/core/ipv4/icmp.o
+ .bss           0x0000521c        0x0 build/lwip/core/ipv4/igmp.o
+ .bss           0x0000521c       0x10 build/lwip/core/ipv4/ip4_addr.o
+ .bss           0x0000522c        0x2 build/lwip/core/ipv4/ip4.o
+ *fill*         0x0000522e        0x2 
+ .bss           0x00005230        0x6 build/lwip/core/ipv4/ip4_frag.o
+ *fill*         0x00005236        0x2 
+ .bss           0x00005238        0x0 build/startup.o
+ .bss           0x00005238        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-impure.o)
+ .bss           0x00005238        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memset.o)
+ .bss           0x00005238        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+ .bss           0x00005238        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+ .bss           0x00005238      0x13c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+                0x00005238                __sf
+                0x00005370                __stdio_exit_handler
+ .bss           0x00005374        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+ .bss           0x00005374        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+ .bss           0x00005374        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+ .bss           0x00005374        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcpy.o)
+ .bss           0x00005374       0x34 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+                0x00005374                __malloc_current_mallinfo
+                0x0000539c                __malloc_max_total_mem
+                0x000053a0                __malloc_max_sbrked_mem
+                0x000053a4                __malloc_top_pad
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-errno.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mlock.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+ .bss           0x000053a8        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+ .bss           0x000053a8        0x4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+                0x000053a8                errno
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-malloc.o)
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+ .bss           0x000053ac        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+ .bss           0x000053ac        0x4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+                0x000053ac                _PathLocale
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o)
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+ .bss           0x000053b0        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtend.o
+ *(COMMON)
+                0x000053b0                        _bss_end = .
+                0x8001afe0                        _data_load = LOADADDR (.data)
+                0x00006000                        _stack_top = (ORIGIN (RAM) + LENGTH (RAM))
+                0x00005000                        _stack_bottom = (_stack_top - 0x1000)
+                0xc0800000                        _vram_start = ORIGIN (VRAM)
+                0x000053b0                        _end = .
+OUTPUT(build/bios.elf elf32-m68k)
+
+.comment        0x00000000       0x3c
+ .comment       0x00000000       0x3c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtbegin.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/drv_enc28j60.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/exception.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/gpu.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/main.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/opl3.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/syscalls.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/tcpconsole.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/tftp.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/uart.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/altcp_alloc.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/altcp.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/altcp_tcp.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/def.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/dns.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/ethernet.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/inet_chksum.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/init.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/ip.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/mem.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/memp.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/netif.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/pbuf.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/raw.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/sys.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/stats.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/tcp.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/tcp_in.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/tcp_out.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/timeouts.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/udp.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/ipv4/acd.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/ipv4/autoip.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/ipv4/dhcp.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/ipv4/etharp.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/ipv4/icmp.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/ipv4/igmp.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/ipv4/ip4_addr.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/ipv4/ip4.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 build/lwip/core/ipv4/ip4_frag.o
+                                 0x2b (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-impure.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-errno.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mlock.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-malloc.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+                                 0x13 (size before relaxing)
+ .comment       0x0000003c        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/crtend.o
+                                 0x2b (size before relaxing)
+
+.debug_info     0x00000000    0x19f24
+ .debug_info    0x00000000      0x735 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-impure.o)
+ .debug_info    0x00000735       0x24 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memset.o)
+ .debug_info    0x00000759      0x108 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+ .debug_info    0x00000861      0x144 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+ .debug_info    0x000009a5      0xdef /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+ .debug_info    0x00001794       0xdb /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+ .debug_info    0x0000186f      0x8a4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+ .debug_info    0x00002113      0x82a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+ .debug_info    0x0000293d       0x24 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcpy.o)
+ .debug_info    0x00002961      0xc34 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+ .debug_info    0x00003595      0xac7 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+ .debug_info    0x0000405c      0x122 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+ .debug_info    0x0000417e      0x71b /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-errno.o)
+ .debug_info    0x00004899      0x776 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o)
+ .debug_info    0x0000500f      0x8be /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+ .debug_info    0x000058cd      0x747 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mlock.o)
+ .debug_info    0x00006014      0xbc2 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+ .debug_info    0x00006bd6      0x783 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+ .debug_info    0x00007359      0x9ff /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+ .debug_info    0x00007d58      0x9ca /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+ .debug_info    0x00008722      0x7d6 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+ .debug_info    0x00008ef8      0x977 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+ .debug_info    0x0000986f     0x14cb /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+ .debug_info    0x0000ad3a      0x764 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+ .debug_info    0x0000b49e      0x7fa /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+ .debug_info    0x0000bc98     0x1291 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+ .debug_info    0x0000cf29      0x7b9 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+ .debug_info    0x0000d6e2      0x79a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-malloc.o)
+ .debug_info    0x0000de7c      0x79c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+ .debug_info    0x0000e618      0x764 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+ .debug_info    0x0000ed7c      0x7a3 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+ .debug_info    0x0000f51f      0x796 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+ .debug_info    0x0000fcb5      0x142 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+ .debug_info    0x0000fdf7      0x7fc /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+ .debug_info    0x000105f3      0x7ef /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+ .debug_info    0x00010de2     0x1b76 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+ .debug_info    0x00012958      0xa2e /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+ .debug_info    0x00013386      0xb5a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+ .debug_info    0x00013ee0      0xaa2 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+ .debug_info    0x00014982       0xc8 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o)
+ .debug_info    0x00014a4a      0x8a6 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+ .debug_info    0x000152f0      0x830 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+ .debug_info    0x00015b20      0xa63 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+ .debug_info    0x00016583      0xa18 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+ .debug_info    0x00016f9b      0xb66 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+ .debug_info    0x00017b01       0xeb /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+ .debug_info    0x00017bec      0xff5 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+ .debug_info    0x00018be1      0xb69 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+ .debug_info    0x0001974a      0x7da /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+
+.debug_abbrev   0x00000000     0x655e
+ .debug_abbrev  0x00000000      0x185 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-impure.o)
+ .debug_abbrev  0x00000185       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memset.o)
+ .debug_abbrev  0x00000199       0x92 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+ .debug_abbrev  0x0000022b       0xc3 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+ .debug_abbrev  0x000002ee      0x41c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+ .debug_abbrev  0x0000070a       0x8a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+ .debug_abbrev  0x00000794      0x2c3 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+ .debug_abbrev  0x00000a57      0x227 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+ .debug_abbrev  0x00000c7e       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcpy.o)
+ .debug_abbrev  0x00000c92      0x2c8 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+ .debug_abbrev  0x00000f5a      0x274 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+ .debug_abbrev  0x000011ce       0xa1 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+ .debug_abbrev  0x0000126f      0x19a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-errno.o)
+ .debug_abbrev  0x00001409      0x1be /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o)
+ .debug_abbrev  0x000015c7      0x278 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+ .debug_abbrev  0x0000183f      0x1ce /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mlock.o)
+ .debug_abbrev  0x00001a0d      0x2ad /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+ .debug_abbrev  0x00001cba      0x1f3 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+ .debug_abbrev  0x00001ead      0x243 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+ .debug_abbrev  0x000020f0      0x311 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+ .debug_abbrev  0x00002401      0x1d6 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+ .debug_abbrev  0x000025d7      0x1f0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+ .debug_abbrev  0x000027c7      0x4bf /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+ .debug_abbrev  0x00002c86      0x1e0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+ .debug_abbrev  0x00002e66      0x207 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+ .debug_abbrev  0x0000306d      0x34d /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+ .debug_abbrev  0x000033ba      0x1fe /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+ .debug_abbrev  0x000035b8      0x1fc /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-malloc.o)
+ .debug_abbrev  0x000037b4      0x1e5 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+ .debug_abbrev  0x00003999      0x1e0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+ .debug_abbrev  0x00003b79      0x1f1 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+ .debug_abbrev  0x00003d6a      0x1e0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+ .debug_abbrev  0x00003f4a       0xd4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+ .debug_abbrev  0x0000401e      0x1d1 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+ .debug_abbrev  0x000041ef      0x206 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+ .debug_abbrev  0x000043f5      0x4ef /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+ .debug_abbrev  0x000048e4      0x264 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+ .debug_abbrev  0x00004b48      0x2cb /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+ .debug_abbrev  0x00004e13      0x252 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+ .debug_abbrev  0x00005065       0x85 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o)
+ .debug_abbrev  0x000050ea      0x238 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+ .debug_abbrev  0x00005322      0x221 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+ .debug_abbrev  0x00005543      0x226 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+ .debug_abbrev  0x00005769      0x234 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+ .debug_abbrev  0x0000599d      0x2fa /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+ .debug_abbrev  0x00005c97       0x83 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+ .debug_abbrev  0x00005d1a      0x3c1 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+ .debug_abbrev  0x000060db      0x256 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+ .debug_abbrev  0x00006331      0x22d /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+
+.debug_aranges  0x00000000      0x618
+ .debug_aranges
+                0x00000000       0x18 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-impure.o)
+ .debug_aranges
+                0x00000018       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memset.o)
+ .debug_aranges
+                0x00000038       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+ .debug_aranges
+                0x00000058       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+ .debug_aranges
+                0x00000078       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+ .debug_aranges
+                0x00000098       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+ .debug_aranges
+                0x000000b8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+ .debug_aranges
+                0x000000d8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+ .debug_aranges
+                0x000000f8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcpy.o)
+ .debug_aranges
+                0x00000118       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+ .debug_aranges
+                0x00000138       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+ .debug_aranges
+                0x00000158       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+ .debug_aranges
+                0x00000178       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-errno.o)
+ .debug_aranges
+                0x00000198       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o)
+ .debug_aranges
+                0x000001b8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+ .debug_aranges
+                0x000001d8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mlock.o)
+ .debug_aranges
+                0x000001f8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+ .debug_aranges
+                0x00000218       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+ .debug_aranges
+                0x00000238       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+ .debug_aranges
+                0x00000258       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+ .debug_aranges
+                0x00000278       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+ .debug_aranges
+                0x00000298       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+ .debug_aranges
+                0x000002b8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+ .debug_aranges
+                0x000002d8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+ .debug_aranges
+                0x000002f8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+ .debug_aranges
+                0x00000318       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+ .debug_aranges
+                0x00000338       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+ .debug_aranges
+                0x00000358       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-malloc.o)
+ .debug_aranges
+                0x00000378       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+ .debug_aranges
+                0x00000398       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+ .debug_aranges
+                0x000003b8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+ .debug_aranges
+                0x000003d8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+ .debug_aranges
+                0x000003f8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+ .debug_aranges
+                0x00000418       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+ .debug_aranges
+                0x00000438       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+ .debug_aranges
+                0x00000458       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+ .debug_aranges
+                0x00000478       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+ .debug_aranges
+                0x00000498       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+ .debug_aranges
+                0x000004b8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+ .debug_aranges
+                0x000004d8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o)
+ .debug_aranges
+                0x000004f8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+ .debug_aranges
+                0x00000518       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+ .debug_aranges
+                0x00000538       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+ .debug_aranges
+                0x00000558       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+ .debug_aranges
+                0x00000578       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+ .debug_aranges
+                0x00000598       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+ .debug_aranges
+                0x000005b8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+ .debug_aranges
+                0x000005d8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+ .debug_aranges
+                0x000005f8       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+
+.debug_line     0x00000000     0xcbd9
+ .debug_line    0x00000000      0x110 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-impure.o)
+ .debug_line    0x00000110       0x6d /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memset.o)
+ .debug_line    0x0000017d      0x201 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+ .debug_line    0x0000037e      0x262 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+ .debug_line    0x000005e0      0x55d /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+ .debug_line    0x00000b3d      0x121 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+ .debug_line    0x00000c5e      0x285 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+ .debug_line    0x00000ee3      0x1bd /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+ .debug_line    0x000010a0       0x69 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcpy.o)
+ .debug_line    0x00001109      0x9a0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+ .debug_line    0x00001aa9      0x581 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+ .debug_line    0x0000202a      0x194 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+ .debug_line    0x000021be      0x132 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-errno.o)
+ .debug_line    0x000022f0      0x17d /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o)
+ .debug_line    0x0000246d      0x3e9 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+ .debug_line    0x00002856      0x176 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mlock.o)
+ .debug_line    0x000029cc      0x3ae /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+ .debug_line    0x00002d7a      0x19d /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+ .debug_line    0x00002f17      0x249 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+ .debug_line    0x00003160      0x470 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+ .debug_line    0x000035d0      0x1d6 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+ .debug_line    0x000037a6      0x224 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+ .debug_line    0x000039ca     0x1dc1 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+ .debug_line    0x0000578b      0x1aa /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+ .debug_line    0x00005935      0x20b /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+ .debug_line    0x00005b40     0x14e4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+ .debug_line    0x00007024      0x2d7 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+ .debug_line    0x000072fb      0x180 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-malloc.o)
+ .debug_line    0x0000747b      0x1a9 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+ .debug_line    0x00007624      0x1a9 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+ .debug_line    0x000077cd      0x1b4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+ .debug_line    0x00007981      0x1a8 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+ .debug_line    0x00007b29      0x1bc /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+ .debug_line    0x00007ce5      0x1a9 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+ .debug_line    0x00007e8e      0x1c7 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+ .debug_line    0x00008055     0x13ee /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+ .debug_line    0x00009443      0x1a0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+ .debug_line    0x000095e3      0x287 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+ .debug_line    0x0000986a      0x223 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+ .debug_line    0x00009a8d       0xfd /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o)
+ .debug_line    0x00009b8a      0x298 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+ .debug_line    0x00009e22      0x1ad /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+ .debug_line    0x00009fcf      0x21a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+ .debug_line    0x0000a1e9      0x5fe /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+ .debug_line    0x0000a7e7      0x6a7 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+ .debug_line    0x0000ae8e      0x148 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+ .debug_line    0x0000afd6     0x1113 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+ .debug_line    0x0000c0e9      0x920 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+ .debug_line    0x0000ca09      0x1d0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+
+.debug_str      0x00000000     0x19d1
+ .debug_str     0x00000000     0x19d1 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-impure.o)
+                                0x45a (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memset.o)
+                                 0x79 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+                                0x13b (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+                                0x16c (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+                                0x65d (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+                                0x13f (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+                                0x4b4 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+                                0x493 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcpy.o)
+                                 0x79 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+                                0x675 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+                                0x5bd (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+                                0x139 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-errno.o)
+                                0x44f (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o)
+                                0x457 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+                                0x4ba (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mlock.o)
+                                0x473 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+                                0x5e8 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+                                0x45d (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+                                0x4b9 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+                                0x4dc (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+                                0x465 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+                                0x59c (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+                                0x893 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+                                0x454 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+                                0x474 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+                                0x791 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+                                0x486 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-malloc.o)
+                                0x47a (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+                                0x458 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+                                0x451 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+                                0x466 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+                                0x455 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+                                0x153 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+                                0x49e (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+                                0x48e (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+                                0x74b (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+                                0x69b (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+                                0x6d4 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+                                0x67b (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o)
+                                0x13c (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+                                0x4a7 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+                                0x49a (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+                                0x682 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+                                0x4f9 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+                                0x4dc (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+                                0x132 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+                                0x7e5 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+                                0x548 (size before relaxing)
+ .debug_str     0x000019d1        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+                                0x46f (size before relaxing)
+
+.debug_line_str
+                0x00000000       0x76
+ .debug_line_str
+                0x00000000       0x76 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memset.o)
+                                 0x6d (size before relaxing)
+ .debug_line_str
+                0x00000076        0x0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcpy.o)
+                                 0x6d (size before relaxing)
+
+.debug_loclists
+                0x00000000     0xb680
+ .debug_loclists
+                0x00000000       0xfd /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+ .debug_loclists
+                0x000000fd      0x3de /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+ .debug_loclists
+                0x000004db      0x19a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+ .debug_loclists
+                0x00000675       0x25 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+ .debug_loclists
+                0x0000069a       0x6e /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+ .debug_loclists
+                0x00000708       0x87 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+ .debug_loclists
+                0x0000078f      0x94a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+ .debug_loclists
+                0x000010d9      0x3e5 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+ .debug_loclists
+                0x000014be       0xc1 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+ .debug_loclists
+                0x0000157f      0x25a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+ .debug_loclists
+                0x000017d9      0x32d /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+ .debug_loclists
+                0x00001b06       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+ .debug_loclists
+                0x00001b1a       0x92 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+ .debug_loclists
+                0x00001bac      0x141 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+ .debug_loclists
+                0x00001ced       0x62 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+ .debug_loclists
+                0x00001d4f       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+ .debug_loclists
+                0x00001d63     0x2a67 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+ .debug_loclists
+                0x000047ca       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+ .debug_loclists
+                0x000047de       0x3b /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+ .debug_loclists
+                0x00004819     0x22e1 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+ .debug_loclists
+                0x00006afa       0x1d /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+ .debug_loclists
+                0x00006b17       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+ .debug_loclists
+                0x00006b2b       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+ .debug_loclists
+                0x00006b3f       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+ .debug_loclists
+                0x00006b53       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+ .debug_loclists
+                0x00006b67       0xdf /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+ .debug_loclists
+                0x00006c46       0x1c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+ .debug_loclists
+                0x00006c62     0x1a8c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+ .debug_loclists
+                0x000086ee       0x21 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+ .debug_loclists
+                0x0000870f       0x32 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+ .debug_loclists
+                0x00008741       0x33 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+ .debug_loclists
+                0x00008774      0x1f7 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+ .debug_loclists
+                0x0000896b       0xc1 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+ .debug_loclists
+                0x00008a2c       0x3a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+ .debug_loclists
+                0x00008a66      0x3d0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+ .debug_loclists
+                0x00008e36      0x1fa /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+ .debug_loclists
+                0x00009030       0x8b /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+ .debug_loclists
+                0x000090bb     0x1447 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+ .debug_loclists
+                0x0000a502     0x116a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+ .debug_loclists
+                0x0000b66c       0x14 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+
+.debug_frame    0x00000000     0x149c
+ .debug_frame   0x00000000       0x30 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strncmp.o)
+ .debug_frame   0x00000030       0x34 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memmove.o)
+ .debug_frame   0x00000064      0x15c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+ .debug_frame   0x000001c0       0x24 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strlen.o)
+ .debug_frame   0x000001e4       0x7c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+ .debug_frame   0x00000260       0x44 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-printf.o)
+ .debug_frame   0x000002a4       0xa4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+ .debug_frame   0x00000348       0x90 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-freer.o)
+ .debug_frame   0x000003d8       0x30 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memcmp.o)
+ .debug_frame   0x00000408       0x24 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-errno.o)
+ .debug_frame   0x0000042c       0x34 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setbuf.o)
+ .debug_frame   0x00000460       0x3c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+ .debug_frame   0x0000049c       0x34 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mlock.o)
+ .debug_frame   0x000004d0       0x50 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+ .debug_frame   0x00000520       0x2c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sbrkr.o)
+ .debug_frame   0x0000054c       0xa8 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-stdio.o)
+ .debug_frame   0x000005f4       0xd0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+ .debug_frame   0x000006c4       0x3c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fwalk.o)
+ .debug_frame   0x00000700       0x30 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fstatr.o)
+ .debug_frame   0x00000730       0xa8 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+ .debug_frame   0x000007d8       0x2c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-isattyr.o)
+ .debug_frame   0x00000804       0x5c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reent.o)
+ .debug_frame   0x00000860       0x80 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+ .debug_frame   0x000008e0       0x48 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+ .debug_frame   0x00000928       0x4c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-malloc.o)
+ .debug_frame   0x00000974       0x30 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-writer.o)
+ .debug_frame   0x000009a4       0x2c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-closer.o)
+ .debug_frame   0x000009d0       0x30 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-lseekr.o)
+ .debug_frame   0x00000a00       0x30 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-readr.o)
+ .debug_frame   0x00000a30       0x30 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-memchr.o)
+ .debug_frame   0x00000a60       0x38 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-sprint_r.o)
+ .debug_frame   0x00000a98       0x70 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-assert.o)
+ .debug_frame   0x00000b08      0x37c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+ .debug_frame   0x00000e84       0x44 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-localeconv.o)
+ .debug_frame   0x00000ec8       0x94 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+ .debug_frame   0x00000f5c       0x38 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mbtowc_r.o)
+ .debug_frame   0x00000f94       0x2c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-abort.o)
+ .debug_frame   0x00000fc0       0x40 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+ .debug_frame   0x00001000       0x44 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fiprintf.o)
+ .debug_frame   0x00001044       0x34 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wctomb_r.o)
+ .debug_frame   0x00001078      0x100 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+ .debug_frame   0x00001178      0x154 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+ .debug_frame   0x000012cc       0x2c /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-strcmp.o)
+ .debug_frame   0x000012f8       0xa4 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+ .debug_frame   0x0000139c       0xc0 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)
+ .debug_frame   0x0000145c       0x40 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signalr.o)
+
+.debug_rnglists
+                0x00000000      0x471
+ .debug_rnglists
+                0x00000000       0x22 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-findfp.o)
+ .debug_rnglists
+                0x00000022       0x1f /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fclose.o)
+ .debug_rnglists
+                0x00000041       0x30 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mallocr.o)
+ .debug_rnglists
+                0x00000071       0x15 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-setvbuf.o)
+ .debug_rnglists
+                0x00000086       0x2a /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-makebuf.o)
+ .debug_rnglists
+                0x000000b0       0x56 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fflush.o)
+ .debug_rnglists
+                0x00000106      0x101 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfprintf.o)
+ .debug_rnglists
+                0x00000207       0x27 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-dtoa.o)
+ .debug_rnglists
+                0x0000022e       0x15 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-wsetup.o)
+ .debug_rnglists
+                0x00000243       0x95 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-mprec.o)
+ .debug_rnglists
+                0x000002d8       0x16 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-locale.o)
+ .debug_rnglists
+                0x000002ee       0x2e /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-callocr.o)
+ .debug_rnglists
+                0x0000031c       0x26 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-fvwrite.o)
+ .debug_rnglists
+                0x00000342       0x56 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-signal.o)
+ .debug_rnglists
+                0x00000398       0x20 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-vfiprintf.o)
+ .debug_rnglists
+                0x000003b8       0xb9 /home/roberts7531/m68k-toolchain/install/lib/gcc/m68k-elf/16.0.0/../../../../m68k-elf/lib/libc.a(libc_a-reallocr.o)

@@ -48,6 +48,8 @@ struct uartRegsWrite{
     volatile uint8_t setOutput;
     volatile uint8_t resetOutput;
 };
+
+void detectUart(void);
 void ioTest(void);
 uint8_t spiExchange(uint8_t csPin, uint8_t dataOut);
 void setOutput(uint8_t pin);

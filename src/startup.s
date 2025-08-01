@@ -1,16 +1,19 @@
     .section .startup
     .long _stack_top
-    .long _start
+    .long start
+    .global start
 
 
     .global main
 
 
-_start:
+start:
     lea _stack_top, %a7
     lea _vram_start, %a0
     move.b #'A',(%a0)
     move    #0x2700,%sr
+
+   
     lea _data_load, %a0
     lea _data_start, %a1
     lea _data_end, %a2

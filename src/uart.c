@@ -1,7 +1,7 @@
 #include "uart.h"
 #include <stdbool.h>
 #include "exception.h"
-
+#include <stdio.h>
 volatile bool uartPresent = false;
 volatile bool ledState = false;
 volatile int dummy;
@@ -19,7 +19,7 @@ void __attribute__((interrupt)) systemTickHandler(void){
 void __attribute__((interrupt)) detectUartHandler(void){
     dummy = UART_READ_REGS->stopCounter;
     dummy = UART_READ_REGS->ISR;
-    print("Uart detected!\n");
+    printf("Uart detected!\n");
     uartPresent = true;
     installHandler(30,(uint32_t)systemTickHandler);
 }
@@ -27,7 +27,7 @@ void __attribute__((interrupt)) detectUartHandler(void){
 
 void detectUart(){
     //installHandler();
-    print("Trying uart\n");
+    printf("Trying uart\n");
     installHandler(30,(uint32_t)detectUartHandler);
     UART_WRITE_REGS->ACR = 0xFF;
     UART_WRITE_REGS->CTUR = 0xFF;
@@ -37,6 +37,7 @@ void detectUart(){
     UART_WRITE_REGS->setOutput = 0xff;
 
     dummy = UART_READ_REGS->startCounter;
+    __asm("move    #0x2000,%sr");
 }
 
 
