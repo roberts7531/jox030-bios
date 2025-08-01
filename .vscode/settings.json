@@ -1,6 +1,12 @@
 {
     "files.associations": {
         "stdint.h": "c",
-        "uart.h": "c"
-    }
+        "uart.h": "c",
+        "*.cdisabled": "c",
+        "tftp_client.h": "c"
+    },
+    "[m68k]": {
+        "editor.rulers": []
+    },
+    "idf.pythonInstallPath": "/usr/bin/python3"
 }
